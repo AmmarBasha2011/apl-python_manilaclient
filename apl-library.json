@@ -1,20 +1,20 @@
 {
-  "name": "python_manilaclient",
-  "package": "python-manilaclient",
-  "version": "1.0.0",
-  "title": "مكتبة python_manilaclient — مكتبة manilaclient للغة APL للغة APL",
-  "description": "مكتبة manilaclient للغة APL. كلمات عربية للغة APL تلف حزمة manilaclient.",
-  "entry": "python_manilaclient_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-manilaclient"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_manilaclient"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_manilaclient"
+ "name": "python_manilaclient",
+ "package": "python-manilaclient",
+ "version": "1.0.0",
+ "title": "مكتبة python_manilaclient للغة APL",
+ "description": "مكتبة manilaclient للغة APL. كلمات عربية للغة APL تلف حزمة manilaclient.",
+ "entry": "python_manilaclient_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-manilaclient"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_manilaclient"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_manilaclient"
 }
