@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة python_manilaclient للغة APL
 
 مكتبة manilaclient للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `manilaclient`.
